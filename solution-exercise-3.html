@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Registration Form</title>
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <h1>Web Development Bootcamp</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#register">Register</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Article for main content -->
+        <article>
+            <!-- Courses Table Section -->
+            <section id="courses">
+                <h2>Available Courses</h2>
+                <table>
+                    <caption>Our Web Development Course Offerings</caption>
+                    <thead>
+                        <tr>
+                            <th>Course Name</th>
+                            <th>Duration</th>
+                            <th>Instructor</th>
+                            <th>Price</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>HTML & CSS Basics</td>
+                            <td>4 weeks</td>
+                            <td>John Smith</td>
+                            <td>$299</td>
+                        </tr>
+                        <tr>
+                            <td>JavaScript Fundamentals</td>
+                            <td>6 weeks</td>
+                            <td>Jane Doe</td>
+                            <td>$399</td>
+                        </tr>
+                        <tr>
+                            <td>React Development</td>
+                            <td>8 weeks</td>
+                            <td>Mike Johnson</td>
+                            <td>$499</td>
+                        </tr>
+                        <tr>
+                            <td>Full Stack Bootcamp</td>
+                            <td>12 weeks</td>
+                            <td>Sarah Williams</td>
+                            <td>$999</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="4">Total Courses: 4</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </section>
+
+            <!-- Registration Form Section -->
+            <section id="register">
+                <h2>Register for a Course</h2>
+                <form action="#" method="post">
+                    <!-- Personal Information Fieldset -->
+                    <fieldset>
+                        <legend>Personal Information</legend>
+                        
+                        <label for="firstName">First Name:</label>
+                        <input type="text" id="firstName" name="firstName" placeholder="Enter your first name" required>
+                        <br><br>
+                        
+                        <label for="lastName">Last Name:</label>
+                        <input type="text" id="lastName" name="lastName" placeholder="Enter your last name" required>
+                        <br><br>
+                        
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+                        <br><br>
+                        
+                        <label for="phone">Phone Number:</label>
+                        <input type="tel" id="phone" name="phone" placeholder="(555) 123-4567">
+                        <br><br>
+                        
+                        <label for="dob">Date of Birth:</label>
+                        <input type="date" id="dob" name="dob">
+                        <br><br>
+                    </fieldset>
+
+                    <!-- Course Selection Fieldset -->
+                    <fieldset>
+                        <legend>Course Selection</legend>
+                        
+                        <label for="course">Select a Course:</label>
+                        <select id="course" name="course" required>
+                            <option value="">Select a course...</option>
+                            <option value="html-css">HTML & CSS Basics</option>
+                            <option value="javascript">JavaScript Fundamentals</option>
+                            <option value="react">React Development</option>
+                            <option value="fullstack">Full Stack Bootcamp</option>
+                        </select>
+                        <br><br>
+                    </fieldset>
+
+                    <!-- Additional Information Fieldset -->
+                    <fieldset>
+                        <legend>Additional Information</legend>
+                        
+                        <!-- Experience Level Radio Buttons -->
+                        <p>Experience Level (required):</p>
+                        <label>
+                            <input type="radio" name="experience" value="beginner" required>
+                            Beginner
+                        </label>
+                        <br>
+                        <label>
+                            <input type="radio" name="experience" value="intermediate" required>
+                            Intermediate
+                        </label>
+                        <br>
+                        <label>
+                            <input type="radio" name="experience" value="advanced" required>
+                            Advanced
+                        </label>
+                        <br><br>
+
+                        <!-- Preferred Learning Method Checkboxes -->
+                        <p>Preferred Learning Method (select at least one):</p>
+                        <label>
+                            <input type="checkbox" name="learningMethod" value="online">
+                            Online
+                        </label>
+                        <br>
+                        <label>
+                            <input type="checkbox" name="learningMethod" value="in-person">
+                            In-person
+                        </label>
+                        <br>
+                        <label>
+                            <input type="checkbox" name="learningMethod" value="hybrid">
+                            Hybrid
+                        </label>
+                        <br><br>
+
+                        <!-- Comments Textarea -->
+                        <label for="comments">Comments/Questions:</label>
+                        <br>
+                        <textarea id="comments" name="comments" rows="5" cols="50" placeholder="Any questions or additional information you'd like to share..."></textarea>
+                        <br><br>
+                    </fieldset>
+
+                    <!-- Form Action Buttons -->
+                    <button type="submit">Submit Registration</button>
+                    <button type="reset">Reset Form</button>
+                </form>
+            </section>
+
+            <!-- Contact Information Table Section -->
+            <section id="contact">
+                <h2>Contact Information</h2>
+                <table>
+                    <tr>
+                        <th>Contact Method</th>
+                        <th>Details</th>
+                    </tr>
+                    <tr>
+                        <td>Email</td>
+                        <td>info@webdevbootcamp.com</td>
+                    </tr>
+                    <tr>
+                        <td>Phone</td>
+                        <td>(555) 123-4567</td>
+                    </tr>
+                    <tr>
+                        <td>Address</td>
+                        <td>123 Learning Street, Tech City, TC 12345</td>
+                    </tr>
+                    <tr>
+                        <td>Office Hours</td>
+                        <td>Monday - Friday, 9:00 AM - 5:00 PM</td>
+                    </tr>
+                </table>
+            </section>
+        </article>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Web Development Bootcamp. All rights reserved.</p>
+        <p>
+            <a href="#privacy">Privacy Policy</a> | 
+            <a href="#terms">Terms of Service</a>
+        </p>
+    </footer>
+</body>
+</html>
